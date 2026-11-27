@@ -1,0 +1,5 @@
+src.html
+*.part
+build.py
+__pycache__/
+*.bak_*

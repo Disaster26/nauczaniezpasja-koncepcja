@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Miksturka matematyczna - ściąga z matematyki do egzaminu ósmoklasisty | Nauczanie z pasją</title>
+<meta name="description" content="Miksturka matematyczna Ireny Wadowskiej: cała matematyka szkoły podstawowej na jednej składanej ściądze. Zgodna z podstawą programową i wymaganiami egzaminu ósmoklasisty.">
+<meta property="og:title" content="Miksturka matematyczna - matematyka szkoły podstawowej w pigułce">
+<meta property="og:description" content="Składane kompendium matematyki szkoły podstawowej, zgodne z wymaganiami egzaminu ósmoklasisty. Autorka: mgr Irena Wadowska.">
+<meta property="og:image" content="img/ulotki-1400.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0C84C0">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/hero-m-720.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-720.webp 720w, img/hero-m-1000.webp 1000w" imagesizes="100vw" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-1600.webp" imagesrcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" imagesizes="100vw" media="(min-width:761px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/fraunces-rdzen.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/figtree-rdzen.woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Figtree";font-weight:400 700;font-display:swap;src:url(fonts/figtree-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Figtree";font-weight:400 700;font-display:swap;src:url(fonts/figtree-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--nb:#0C84C0;--nb2:#0A6EA3;--btn:#0A6A9E;--btnh:#08557F;--gr:#0B2740;--gr2:#123A5C;--sz:#F1F5F9;--lin:#D9E2EA;--tx:#16222E;--tx2:#4A5866;--cz:#E2463B;--w:1200px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tx);font:17px/1.65 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--nb2)}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,48px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.wr{max-width:var(--w);margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+/* nagłówek */
+.top{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--lin)}
+.top .wr{display:flex;align-items:center;gap:24px;height:72px}
+.marka{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tx);flex:none}
+.marka img{width:46px;height:46px}
+.marka b{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:21px;line-height:1.05;display:block}
+.marka small{display:block;font-size:13px;color:var(--tx2);line-height:1.2}
+.menu{display:flex;gap:26px;margin-left:auto}
+.menu a{color:var(--tx);text-decoration:none;font-size:16px;padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--nb)}
+.menu a.on{border-color:var(--nb);color:var(--nb2)}
+.kup-top{flex:none;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:11px 18px;border-radius:4px}
+.kup-top:hover{background:var(--btnh)}
+.burger{display:none;margin-left:auto;background:none;border:0;padding:10px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:var(--tx);margin:6px 0;transition:.2s}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 72px);display:flex;align-items:flex-start;color:#fff;overflow:hidden;background:var(--gr)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:50% 0%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(11,39,64,.9) 0%,rgba(11,39,64,.74) 36%,rgba(11,39,64,0) 64%)}
+.hero .wr{position:relative;z-index:2;width:100%;padding-top:clamp(56px,10vh,130px);padding-bottom:48px;display:flex;justify-content:flex-end}
+.hero .tekst{max-width:640px}
+.hero h1{font-size:clamp(36px,3.1vw,54px);font-weight:600}
+.hero h1 span{display:block;font-weight:400;font-size:clamp(17px,1.2vw,21px);line-height:1.5;margin-top:18px;max-width:34em;font-family:"Figtree",system-ui,sans-serif;letter-spacing:0}
+.hero .akcje{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;font-size:18px;padding:16px 26px;border-radius:4px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--btnh)}
+.btn .cena-s{font-weight:400;opacity:.85;text-decoration:line-through;font-size:15px}
+.hero .info{font-size:16px;opacity:.92}
+.petla{width:58px;height:96px;color:#fff;flex:none}
+/* sekcje */
+section{padding:clamp(64px,9vw,120px) 0}
+.szary{background:var(--sz)}
+.zygzak{display:block;width:120px;height:14px;color:var(--nb);margin:0 0 22px}
+.lead{font-size:clamp(19px,1.6vw,22px);line-height:1.55;color:var(--tx)}
+.dwa{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.dwa .fot{position:relative}
+.dwa .fot img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.dwa .fot .podp{position:absolute;left:-28px;bottom:28px;background:#fff;padding:14px 18px;border-left:3px solid var(--nb);font-size:15px;max-width:250px;box-shadow:0 10px 30px rgba(11,39,64,.12)}
+.cytat{font-family:"Fraunces",Georgia,serif;font-size:clamp(22px,2.2vw,28px);line-height:1.35;color:var(--nb2);margin:28px 0 0;padding-left:22px;border-left:3px solid var(--nb)}
+/* harmonijka: 5 działów jak złożone pola ulotki */
+.harm{display:grid;grid-template-columns:repeat(5,1fr);margin-top:48px;border:1px solid var(--lin);background:#fff;box-shadow:0 18px 40px rgba(11,39,64,.08)}
+.pole{padding:30px 24px 34px;position:relative;min-height:330px}
+.pole:nth-child(even){background:linear-gradient(90deg,#F6F9FC 0%,#EAF1F7 100%)}
+.pole:nth-child(odd){background:linear-gradient(90deg,#fff 0%,#F7FAFC 100%)}
+.pole+.pole{border-left:1px dashed #B9CAD9}
+.pole .nr{font-family:"Fraunces",Georgia,serif;font-size:44px;line-height:1;color:var(--nb);font-weight:500}
+.pole h3{font-size:21px;margin:16px 0 12px}
+.pole p{font-size:15.5px;color:var(--tx2);margin:0}
+.uwaga{margin-top:26px;color:var(--tx2);font-size:16px}
+/* dla kogo */
+.osoby{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:1px solid var(--lin)}
+.osoba{padding:28px 28px 8px 0}
+.osoba+.osoba{padding-left:28px;border-left:1px solid var(--lin)}
+.osoba h3{margin-bottom:10px}
+.osoba p{color:var(--tx2);font-size:16px}
+/* galeria */
+.gal-g{display:flex;justify-content:space-between;align-items:end;gap:20px}
+.strz{display:flex;gap:10px}
+.strz button{width:46px;height:46px;border:1px solid var(--lin);background:#fff;border-radius:50%;cursor:pointer;color:var(--tx);font-size:20px;line-height:1}
+.strz button:hover{border-color:var(--nb);color:var(--nb)}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:10px;scrollbar-width:thin;cursor:grab;-webkit-overflow-scrolling:touch}
+.gal.ciag{cursor:grabbing;scroll-snap-type:none}
+.gal figure{margin:0;flex:0 0 auto;scroll-snap-align:start}
+.gal img{height:clamp(320px,36vw,460px);width:auto;border-radius:4px;pointer-events:none;user-select:none}
+.gal figcaption{font-size:14.5px;color:var(--tx2);margin-top:10px;max-width:360px}
+.fakty{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.fakty div{border-top:2px solid var(--nb);padding-top:16px}
+.fakty b{display:block;font-family:"Fraunces",Georgia,serif;font-size:24px;font-weight:600;margin-bottom:6px}
+.fakty span{color:var(--tx2);font-size:16px}
+/* autorka - jedyna ciemna sekcja */
+.ciemna{background:var(--gr);color:#E8EEF4}
+.ciemna h2{color:#fff}
+.ciemna .dwa{grid-template-columns:.9fr 1.1fr}
+.ciemna .fot img{aspect-ratio:2/3;max-width:440px;width:100%}
+.ciemna p{color:#C9D5E1}
+.ciemna .cytat{color:#fff;border-color:var(--nb)}
+.ciemna .cytat small{display:block;font-family:"Figtree",system-ui,sans-serif;font-size:15px;color:#9FB3C6;margin-top:8px}
+.podpis{background:#fff;border-radius:4px;padding:6px 14px;display:inline-block;margin-top:10px}
+.podpis img{width:150px;height:auto}
+/* sklep */
+.sklep{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);align-items:center}
+.sklep .fot img{width:100%;max-width:440px;border-radius:4px;margin:0 auto}
+.cena{display:flex;align-items:baseline;gap:16px;margin:22px 0 6px}
+.cena s{color:var(--tx2);font-size:22px}
+.cena b{font-family:"Fraunces",Georgia,serif;font-size:56px;font-weight:600;color:var(--cz);line-height:1}
+.cena-dop{color:var(--tx2);font-size:15px;margin-bottom:26px}
+.koszyk{display:flex;gap:14px;flex-wrap:wrap;align-items:stretch}
+.ilosc{display:flex;border:1px solid var(--lin);border-radius:4px;background:#fff}
+.ilosc button{width:46px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--tx)}
+.ilosc input{width:46px;border:0;text-align:center;font:600 18px "Figtree",sans-serif;color:var(--tx);background:none}
+.dodano{margin-top:14px;color:var(--nb2);font-weight:600;min-height:1.6em}
+.lista{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--lin)}
+.lista li{padding:12px 0;border-bottom:1px solid var(--lin);font-size:16px;color:var(--tx2);display:flex;gap:12px}
+.lista li b{color:var(--tx);min-width:120px;font-weight:600}
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(36px,6vw,80px)}
+.dane a{display:block;font-family:"Fraunces",Georgia,serif;font-size:clamp(22px,2.2vw,28px);color:var(--tx);text-decoration:none;margin:6px 0 18px;word-break:break-word}
+.dane a:hover{color:var(--nb2)}
+.dane small{display:block;font-size:14px;color:var(--tx2);text-transform:none}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-size:14.5px;color:var(--tx2);display:block}
+input,textarea{width:100%;margin-top:6px;padding:13px 14px;border:1px solid #C7D3DE;border-radius:4px;font:16px "Figtree",sans-serif;color:var(--tx);background:#fff}
+input:focus,textarea:focus{outline:2px solid var(--nb);border-color:var(--nb)}
+.pelne{grid-column:1/-1}
+.zgoda{display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.zgoda input{width:auto;margin-top:4px}
+.form-info{grid-column:1/-1;font-size:14.5px;color:var(--nb2);min-height:1.4em;margin:0}
+/* stopka */
+footer{background:var(--sz);border-top:1px solid var(--lin);padding:48px 0 30px;font-size:15px;color:var(--tx2)}
+.stopka{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.stopka b{color:var(--tx);display:block;margin-bottom:8px}
+.stopka a{color:var(--tx2);text-decoration:none;display:block;padding:3px 0}
+.stopka a:hover{color:var(--nb2)}
+.dol{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--lin);margin-top:32px;padding-top:20px}
+/* cookies */
+.cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:720px;margin:0 auto;background:#fff;border:1px solid var(--lin);box-shadow:0 12px 34px rgba(11,39,64,.18);border-radius:6px;padding:14px 16px;display:flex;gap:14px;align-items:center;font-size:14px;line-height:1.45}
+.cookies[hidden]{display:none}
+.cookies p{margin:0;flex:1}
+.cookies button{border:1px solid var(--btn);background:var(--btn);color:#fff;font:600 14px "Figtree",sans-serif;padding:9px 14px;border-radius:4px;cursor:pointer;white-space:nowrap}
+.cookies button.nie{background:#fff;color:var(--nb2)}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+@media (max-width:1080px){
+ .menu{gap:18px}.menu a{font-size:15px}
+ .harm{grid-template-columns:repeat(5,minmax(230px,1fr));overflow-x:auto;scroll-snap-type:x mandatory}
+ .pole{scroll-snap-align:start}
+}
+@media (max-width:900px){
+ .menu,.kup-top{display:none}
+ .burger{display:block}
+ .top.otw .menu{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--lin);padding:8px 22px 18px}
+ .top.otw .menu a{padding:13px 0;border-bottom:1px solid var(--lin);font-size:18px}
+ .top.otw .menu a.kupm{display:block;border:0;margin-top:12px;background:var(--btn);color:#fff;text-align:center;border-radius:4px;font-weight:600}
+ .dwa,.ciemna .dwa,.sklep,.kontakt{grid-template-columns:1fr}
+ .dwa .fot .podp{left:12px}
+ .osoby{grid-template-columns:1fr}
+ .osoba,.osoba+.osoba{padding:22px 0 6px;border-left:0;border-bottom:1px solid var(--lin)}
+ .fakty{grid-template-columns:1fr}
+ .stopka{grid-template-columns:1fr 1fr}
+ .stopka div:first-child{grid-column:1/-1}
+}
+.menu a.kupm{display:none}
+@media (max-width:760px){
+ body{font-size:16.5px}
+ .top .wr{height:64px}
+ .top.otw .menu{top:64px}
+ .marka img{width:40px;height:40px}.marka b{font-size:19px}
+ .hero{min-height:calc(100svh - 64px);align-items:flex-end}
+ .hero .wr{display:block;padding-top:40px}
+ .hero picture img{object-position:50% 18%}
+ .hero:after{background:linear-gradient(0deg,rgba(11,39,64,.94) 0%,rgba(11,39,64,.78) 38%,rgba(11,39,64,.1) 66%,rgba(11,39,64,0) 100%)}
+ .hero .wr{padding-bottom:26px}
+ .hero h1{font-size:clamp(26px,7.2vw,34px)}
+ .hero h1 span{font-size:15px;margin-top:10px}
+ .hero .akcje{margin-top:24px;gap:12px}
+ .btn{font-size:17px;padding:15px 22px;width:100%;justify-content:center}
+ .hero .info{font-size:15px}
+ .petla{display:none}
+ form{grid-template-columns:1fr}
+ .cookies{left:6px;right:6px;bottom:6px;padding:8px 10px;gap:8px;font-size:12px;line-height:1.3}
+ .cookies .prz{display:flex;gap:6px}.cookies button{padding:7px 9px;font-size:12px}
+ .cena b{font-size:46px}
+ .gal img{height:auto;max-height:340px;max-width:82vw;width:auto}
+}
+@media (max-height:700px) and (max-width:760px){.hero h1{font-size:clamp(25px,7vw,30px)}.hero .akcje{margin-top:24px}.hero .info{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="petla" viewBox="0 0 120 200"><g fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M60 70 C 36 64, 18 44, 26 26 C 33 12, 52 14, 60 30 C 68 14, 87 12, 94 26 C 102 44, 84 64, 60 70 Z"/><path d="M60 30 C 50 50, 40 72, 46 90 C 51 104, 69 104, 74 90 C 80 72, 70 50, 60 30"/><path d="M60 104 C 50 118, 74 124, 64 138 C 56 150, 44 146, 48 134 C 52 124, 70 128, 66 146 C 63 160, 56 162, 58 172"/></g><circle cx="58" cy="188" r="4.6" fill="currentColor"/></symbol>
+ <symbol id="zyg" viewBox="0 0 120 14"><path d="M1 12 L13 2 L25 12 L37 2 L49 12 L61 2 L73 12 L85 2 L97 12 L109 2 L119 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top" id="top">
+ <div class="wr">
+  <a class="marka" href="#top"><img src="img/logo-96.webp" width="46" height="46" alt=""><span><b>Nauczanie z pasją</b><small>mgr Irena Wadowska</small></span></a>
+  <nav class="menu" id="menu" aria-label="Menu główne">
+   <a href="#miksturka" class="on">Miksturka</a>
+   <a href="#w-srodku">Co jest w środku</a>
+   <a href="#dla-kogo">Dla kogo</a>
+   <a href="#autorka">O autorce</a>
+   <a href="#kontakt">Kontakt</a>
+   <a href="#sklep" class="kupm">Kup Miksturkę</a>
+  </nav>
+  <a class="kup-top" href="#sklep">Kup Miksturkę</a>
+  <button class="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main id="tresc">
+<section class="hero" aria-label="Miksturka matematyczna">
+ <picture>
+  <source media="(max-width:760px)" srcset="img/hero-m-480.webp 480w, img/hero-m-720.webp 720w, img/hero-m-1000.webp 1000w" sizes="100vw">
+  <img src="img/hero-1600.webp" srcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1707" alt="Irena Wadowska z Miksturką matematyczną" fetchpriority="high">
+ </picture>
+ <div class="wr"><div class="tekst">
+  <h1>Ściąga z matematyki do egzaminu ósmoklasisty, która mieści się w zeszycie<span>Miksturka matematyczna to cała matematyka szkoły podstawowej na czterech stronach A4, złożonych w harmonijkę. Zgodna z podstawą programową i wymaganiami egzaminu.</span></h1>
+  <div class="akcje">
+   <a class="btn" href="#sklep">Kup Miksturkę za 33 zł <span class="cena-s">50 zł</span></a>
+   <span class="info">Wersja papierowa, wysyłka na terenie Polski</span>
+  </div>
+ </div></div>
+</section>
+
+<section id="miksturka">
+ <div class="wr dwa">
+  <div>
+   <svg class="zygzak" aria-hidden="true"><use href="#zyg"/></svg>
+   <h2>Od znaku zapytania do zrozumienia</h2>
+   <p class="lead" style="margin-top:22px">Miksturka jest przewodniczką po matematycznym świecie pojęć, własności i praw poznanych w ciągu ośmiu lat nauki.</p>
+   <p>Każde zagadnienie ma krótkie wyjaśnienie, łatwy przykład i rysunek, który pomaga zapamiętać. Informacje w chmurkach warto zapamiętać, a dla dociekliwych są do rozkminienia. Dzięki temu Miksturka zostaje z uczniem także w kolejnym etapie nauki, aż do matury.</p>
+   <p class="cytat">Zrozumienie, zapamiętanie i zastosowanie matematyki klarowne jak nigdy dotąd.</p>
+  </div>
+  <div class="fot">
+   <img src="img/srodek-600.webp" srcset="img/srodek-460.webp 460w, img/srodek-600.webp 600w, img/srodek-1000.webp 1000w" sizes="(max-width:900px) 92vw, 540px" width="1000" height="1283" alt="Wnętrze Miksturki matematycznej: podzielność liczb z przykładami" loading="lazy">
+   <p class="podp">Tak wygląda środek: podzielność liczb na jednym polu, z przykładami i rysunkiem.</p>
+  </div>
+ </div>
+</section>
+
+<section class="szary" id="w-srodku">
+ <div class="wr">
+  <svg class="zygzak" aria-hidden="true"><use href="#zyg"/></svg>
+  <h2>Co jest w środku</h2>
+  <p class="lead" style="margin-top:18px;max-width:40em">Miksturka łączy wszystkie działy matematyki ze szkoły podstawowej. Rozłożona wygląda jak tu, pole obok pola.</p>
+  <div class="harm" role="list">
+   <div class="pole" role="listitem"><span class="nr">1</span><h3>Liczby i działania</h3><p>Zbiory liczbowe, liczby i działania, system dziesiątkowy i rzymski, oś liczbowa.</p></div>
+   <div class="pole" role="listitem"><span class="nr">2</span><h3>Potęgi i proporcje</h3><p>Proporcja, przybliżenia, wartość bezwzględna, potęgowanie i pierwiastkowanie, notacja wykładnicza.</p></div>
+   <div class="pole" role="listitem"><span class="nr">3</span><h3>Geometria</h3><p>Figury na płaszczyźnie i w przestrzeni, układ współrzędnych, skala, symetria, twierdzenie Pitagorasa, kąty i wielokąty.</p></div>
+   <div class="pole" role="listitem"><span class="nr">4</span><h3>Jednostki</h3><p>Przeliczanie jednostek monetarnych, długości, masy, czasu, prędkości, pola i objętości.</p></div>
+   <div class="pole" role="listitem"><span class="nr">5</span><h3>Prawdopodobieństwo</h3><p>Rachunek prawdopodobieństwa i diagramy.</p></div>
+  </div>
+  <p class="uwaga">Linie przerywane to zgięcia: po złożeniu Miksturka ma 99 x 210 mm.</p>
+ </div>
+</section>
+
+<section id="dla-kogo">
+ <div class="wr">
+  <svg class="zygzak" aria-hidden="true"><use href="#zyg"/></svg>
+  <h2>Fenomenalna ściąga, nie tylko przed egzaminem</h2>
+  <div class="osoby">
+   <div class="osoba"><h3>Ósmoklasiści</h3><p>Szybka powtórka do sprawdzianów i egzaminu ósmoklasisty. Prosty, obrazowy przekaz ułatwia zapamiętywanie.</p></div>
+   <div class="osoba"><h3>Uczniowie szkół średnich</h3><p>Nadrabianie braków ze szkoły podstawowej, szczególnie w pierwszej klasie. Wzory i symbole przydają się aż do matury.</p></div>
+   <div class="osoba"><h3>Uczniowie samodzielni</h3><p>Dla tych, którzy cenią sobie niezależność: przygotowanie do konkursów i olimpiad oraz nauka bez korepetycji.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="szary" id="jak-wyglada">
+ <div class="wr">
+  <div class="gal-g">
+   <div><svg class="zygzak" aria-hidden="true"><use href="#zyg"/></svg><h2>Matematyka w pigułce</h2></div>
+   <div class="strz"><button type="button" data-k="-1" aria-label="Poprzednie zdjęcie">&lsaquo;</button><button type="button" data-k="1" aria-label="Następne zdjęcie">&rsaquo;</button></div>
+  </div>
+  <div class="gal" id="gal">
+   <figure><img src="img/ulotki-800.webp" srcset="img/ulotki-600.webp 600w, img/ulotki-800.webp 800w, img/ulotki-1400.webp 1400w" sizes="(max-width:760px) 82vw, 820px" width="1400" height="788" alt="Kilka egzemplarzy Miksturki matematycznej rozłożonych w wachlarz" loading="lazy"><figcaption>Format A4 złożony w harmonijkę.</figcaption></figure>
+   <figure><img src="img/na-ksiazkach-500.webp" srcset="img/na-ksiazkach-400.webp 400w, img/na-ksiazkach-500.webp 500w, img/na-ksiazkach-733.webp 733w" sizes="(max-width:760px) 227px, 307px" width="733" height="1100" alt="Miksturka matematyczna stojąca na podręcznikach" loading="lazy"><figcaption>Gruby karton: postawiona na biurku jest pod ręką przy zadaniach.</figcaption></figure>
+   <figure><img src="img/na-polce-500.webp" srcset="img/na-polce-400.webp 400w, img/na-polce-500.webp 500w, img/na-polce-733.webp 733w" sizes="(max-width:760px) 227px, 307px" width="733" height="1100" alt="Miksturka matematyczna na półce obok podręczników do liceum" loading="lazy"><figcaption>Obok podręczników do liceum, bo przydaje się dalej.</figcaption></figure>
+   <figure><img src="img/srodek-600.webp" srcset="img/srodek-460.webp 460w, img/srodek-600.webp 600w, img/srodek-1000.webp 1000w" sizes="(max-width:760px) 265px, 359px" width="1000" height="1283" alt="Zbliżenie wnętrza Miksturki z przykładami" loading="lazy"><figcaption>Czytelne przykłady zachęcają do własnych dopisków.</figcaption></figure>
+   <figure><img src="img/podaje-500.webp" srcset="img/podaje-400.webp 400w, img/podaje-500.webp 500w, img/podaje-733.webp 733w" sizes="(max-width:760px) 227px, 307px" width="733" height="1100" alt="Miksturka matematyczna podawana w dłoni" loading="lazy"><figcaption>Po złożeniu 99 x 210 mm, mieści się w zeszycie.</figcaption></figure>
+  </div>
+  <div class="fakty">
+   <div><b>4 strony A4</b><span>tyle zajmuje cała matematyka szkoły podstawowej</span></div>
+   <div><b>99 x 210 mm</b><span>po złożeniu, mieści się w zeszycie</span></div>
+   <div><b>Tylko na papierze</b><span>oryginalna wersja jest dostępna wyłącznie drukiem</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="ciemna" id="autorka">
+ <div class="wr dwa">
+  <div class="fot"><img src="img/w-dloni-500.webp" srcset="img/w-dloni-400.webp 400w, img/w-dloni-500.webp 500w, img/w-dloni-733.webp 733w" sizes="(max-width:900px) 92vw, 440px" width="733" height="1100" alt="Irena Wadowska z Miksturką matematyczną w dłoni" loading="lazy"></div>
+  <div>
+   <svg class="petla" aria-hidden="true" style="color:var(--nb);margin-bottom:18px"><use href="#petla"/></svg>
+   <h2>Kilka słów o mnie</h2>
+   <p class="lead" style="color:#fff;margin-top:22px">Nazywam się Irena Wadowska. Nauczanie to moja pasja.</p>
+   <p>Jestem pedagogiem, trenerem, nauczycielem matematyki i korepetytorem z wieloletnim doświadczeniem. Praca z uczniami klas maturalnych i z pierwszymi ósmoklasistami zainspirowała mnie do opracowania narzędzi z matematyki dla uczniów szkoły podstawowej.</p>
+   <p>Tak powstała Miksturka matematyczna. Postarałam się podać wiedzę w ciekawy i łatwy sposób, żeby pomóc Ci samodzielnie ją utrwalić i jak najlepiej przygotować się do egzaminu ósmoklasisty.</p>
+   <span class="podpis"><img src="img/podpis.png" width="300" height="149" alt="Podpis Ireny Wadowskiej" loading="lazy"></span>
+   <p class="cytat">Ruch jest drzwiami do uczenia się.<small>dr Paul Dennison</small></p>
+  </div>
+ </div>
+</section>
+
+<section id="sklep">
+ <div class="wr sklep">
+  <div class="fot"><img src="img/na-ksiazkach-500.webp" srcset="img/na-ksiazkach-400.webp 400w, img/na-ksiazkach-500.webp 500w, img/na-ksiazkach-733.webp 733w" sizes="(max-width:900px) 92vw, 440px" width="733" height="1100" alt="Miksturka matematyczna, szkoła podstawowa, na podręcznikach" loading="lazy"></div>
+  <div>
+   <svg class="zygzak" aria-hidden="true"><use href="#zyg"/></svg>
+   <h2>Kup Miksturkę zamiast korepetycji</h2>
+   <div class="cena"><s>50 zł</s><b>33 zł</b></div>
+   <p class="cena-dop">Cena promocyjna ze sklepu, stan na 27.11.2026.</p>
+   <div class="koszyk">
+    <div class="ilosc"><button type="button" data-i="-1" aria-label="Mniej">-</button><input id="ile" type="text" inputmode="numeric" value="1" aria-label="Ilość"><button type="button" data-i="1" aria-label="Więcej">+</button></div>
+    <button class="btn" id="dodaj" type="button">Dodaj do koszyka</button>
+   </div>
+   <p class="dodano" id="dodano" aria-live="polite"></p>
+   <ul class="lista">
+    <li><b>Format</b>4 strony A4, harmonijka 99 x 210 mm</li>
+    <li><b>Zakres</b>matematyka szkoły podstawowej, egzamin ósmoklasisty</li>
+    <li><b>Płatność</b>online przez bramkę płatności</li>
+    <li><b>Dostawa</b>na terenie Polski</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="szary" id="kontakt">
+ <div class="wr kontakt">
+  <div class="dane">
+   <svg class="zygzak" aria-hidden="true"><use href="#zyg"/></svg>
+   <h2>Masz pytanie?</h2>
+   <p style="margin:18px 0 26px">O Miksturkę, zamówienie albo naukę matematyki. Odpowiadam osobiście.</p>
+   <small>Telefon</small><a href="tel:+48531722444">531 722 444</a>
+   <small>E-mail</small><a href="mailto:iw.nauczaniezpasja@gmail.com">iw.nauczaniezpasja@gmail.com</a>
+  </div>
+  <form id="form" novalidate>
+   <label>Imię<input name="imie" autocomplete="given-name"></label>
+   <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+   <label class="pelne">Wiadomość<textarea name="tresc" rows="5"></textarea></label>
+   <label class="zgoda pelne"><input type="checkbox" name="zgoda"> <span>Wyrażam zgodę na przetwarzanie danych w celu odpowiedzi na wiadomość (szczegóły w polityce prywatności).</span></label>
+   <div class="pelne"><button class="btn" type="submit">Wyślij wiadomość</button></div>
+   <p class="form-info" id="form-info" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wr">
+  <div class="stopka">
+   <div><b>Nauczanie z pasją</b>mgr Irena Wadowska<br>Miksturka matematyczna - kompendium matematyki szkoły podstawowej</div>
+   <div><b>Sklep</b><a href="#sklep">Kup Miksturkę</a><a href="#kontakt">Regulamin sklepu</a><a href="#kontakt">Polityka prywatności</a></div>
+   <div><b>Kontakt</b><a href="tel:+48531722444">531 722 444</a><a href="mailto:iw.nauczaniezpasja@gmail.com">iw.nauczaniezpasja@gmail.com</a></div>
+  </div>
+  <div class="dol"><span>&copy; 2026 Nauczanie z pasją</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=nauczaniezpasja.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+ </div>
+</footer>
+
+<div class="cookies" id="cookies" hidden>
+ <p>Cookies: niezbędne dla sklepu, statystyki tylko za zgodą.</p>
+ <div class="prz"><button type="button" class="nie" data-c="0">Tylko niezbędne</button> <button type="button" data-c="1">Akceptuję</button></div>
+</div>
+<script>
+(function(){var c=document.getElementById('cookies');try{if(!localStorage.getItem('nzp-cookies'))c.hidden=false}catch(e){c.hidden=false}
+c.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('nzp-cookies',b.dataset.c)}catch(e){}c.hidden=true})})();
+</script>
+<script src="app.js" defer></script>
+</body>
+</html>
