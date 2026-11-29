@@ -129,6 +129,34 @@ section{padding:clamp(64px,9vw,120px) 0}
 .lista{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--lin)}
 .lista li{padding:12px 0;border-bottom:1px solid var(--lin);font-size:16px;color:var(--tx2);display:flex;gap:12px}
 .lista li b{color:var(--tx);min-width:120px;font-weight:600}
+/* wybór wersji: Miksturka albo Miksturka + ebook */
+.warianty{border:0;padding:0;margin:24px 0 22px;min-width:0;display:grid;gap:10px}
+.warianty legend{font-size:14.5px;color:var(--tx2);margin-bottom:10px;padding:0}
+.wariant{position:relative;display:grid;grid-template-columns:22px 1fr auto;gap:4px 14px;align-items:start;padding:16px 18px;border:1px solid var(--lin);border-radius:4px;background:#fff;cursor:pointer;color:var(--tx);font-size:16px;transition:border-color .15s,box-shadow .15s}
+.wariant:hover{border-color:#9DB6CC}
+.wariant input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--btn)}
+.wariant:has(input:checked){border-color:var(--nb);box-shadow:0 0 0 1px var(--nb),0 10px 26px rgba(11,39,64,.08)}
+.wariant input:focus-visible{outline:2px solid var(--nb);outline-offset:2px}
+.w-tresc b{display:block;font-weight:600;font-size:17px;line-height:1.35}
+.w-tresc small{display:block;color:var(--tx2);font-size:14.5px;line-height:1.45;margin-top:3px}
+.w-cena{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:20px;white-space:nowrap;color:var(--tx)}
+.w-cena.w-pozn{font-family:"Figtree",system-ui,sans-serif;font-weight:400;font-size:14px;color:var(--tx2);padding-top:3px}
+.w-znak{position:absolute;top:-10px;right:14px;background:var(--gr);color:#fff;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:3px}
+.cena-zest{font-family:"Fraunces",Georgia,serif;font-size:clamp(28px,3vw,36px);font-weight:600;color:var(--tx);line-height:1.1}
+.cena-zest em{font-style:normal;color:var(--nb2)}
+.sklep .zest-tylko{display:none}
+.sklep.zestaw .zest-tylko{display:flex}
+.sklep.zestaw .podst-tylko{display:none}
+/* okładka ebooka (projekt roboczy, do podmiany na okładkę autorki) */
+.sklep .fot{position:relative;max-width:440px;margin:0 auto;width:100%}
+.okladka{position:absolute;right:-34px;bottom:-26px;width:clamp(150px,15vw,190px);aspect-ratio:1/1.414;background:linear-gradient(160deg,var(--gr2) 0%,var(--gr) 70%);color:#fff;border-radius:2px 6px 6px 2px;box-shadow:0 22px 44px rgba(11,39,64,.32),inset 6px 0 0 rgba(255,255,255,.08);padding:16px 15px 14px 20px;display:flex;flex-direction:column;opacity:0;transform:translateY(14px);transition:opacity .35s,transform .35s;pointer-events:none}
+.sklep.zestaw .okladka{opacity:1;transform:none}
+.okladka:before{content:"";position:absolute;inset:8px 8px 8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:2px}
+.okladka .o-typ{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#9FC9E4;font-weight:600}
+.okladka .o-tyt{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(15px,1.45vw,18px);line-height:1.18;margin-top:10px}
+.okladka svg{width:30px;height:50px;color:var(--nb);margin-top:auto}
+.okladka .o-aut{font-size:11px;line-height:1.35;color:#C9D5E1;margin-top:8px}
+.okladka .o-aut b{display:block;color:#fff;font-weight:600;font-size:12px}
 /* kontakt */
 .kontakt{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(36px,6vw,80px)}
 .dane a{display:block;font-family:"Fraunces",Georgia,serif;font-size:clamp(22px,2.2vw,28px);color:var(--tx);text-decoration:none;margin:6px 0 18px;word-break:break-word}
@@ -205,6 +233,13 @@ footer{background:var(--sz);border-top:1px solid var(--lin);padding:48px 0 30px;
  .cookies{left:6px;right:6px;bottom:6px;padding:8px 10px;gap:8px;font-size:12px;line-height:1.3}
  .cookies .prz{display:flex;gap:6px}.cookies button{padding:7px 9px;font-size:12px}
  .cena b{font-size:46px}
+ .sklep .fot{max-width:340px}
+ .okladka{right:-6px;bottom:-20px;width:132px;padding:12px 11px 11px 15px}
+ .okladka .o-tyt{font-size:14px}
+ .okladka svg{width:24px;height:40px}
+ .wariant{padding:15px 14px;gap:4px 12px;grid-template-columns:22px 1fr}
+ .w-cena{font-size:18px;grid-column:2}
+ .w-cena.w-pozn{padding-top:0}
  .gal img{height:auto;max-height:340px;max-width:82vw;width:auto}
 }
 @media (max-height:700px) and (max-width:760px){.hero h1{font-size:clamp(25px,7vw,30px)}.hero .akcje{margin-top:24px}.hero .info{display:none}}
@@ -330,13 +365,22 @@ footer{background:var(--sz);border-top:1px solid var(--lin);padding:48px 0 30px;
 </section>
 
 <section id="sklep">
- <div class="wr sklep">
-  <div class="fot"><img src="img/na-ksiazkach-500.webp" srcset="img/na-ksiazkach-400.webp 400w, img/na-ksiazkach-500.webp 500w, img/na-ksiazkach-733.webp 733w" sizes="(max-width:900px) 92vw, 440px" width="733" height="1100" alt="Miksturka matematyczna, szkoła podstawowa, na podręcznikach" loading="lazy"></div>
+ <div class="wr sklep" id="sklep-box">
+  <div class="fot"><img src="img/na-ksiazkach-500.webp" srcset="img/na-ksiazkach-400.webp 400w, img/na-ksiazkach-500.webp 500w, img/na-ksiazkach-733.webp 733w" sizes="(max-width:900px) 92vw, 440px" width="733" height="1100" alt="Miksturka matematyczna, szkoła podstawowa, na podręcznikach" loading="lazy">
+   <div class="okladka" aria-hidden="true"><span class="o-typ">Ebook PDF</span><span class="o-tyt">Jak samodzielnie uczyć się matematyki?</span><svg><use href="#petla"/></svg><span class="o-aut"><b>Irena Wadowska</b>na bazie Miksturki matematycznej</span></div>
+  </div>
   <div>
    <svg class="zygzak" aria-hidden="true"><use href="#zyg"/></svg>
    <h2>Kup Miksturkę zamiast korepetycji</h2>
-   <div class="cena"><s>50 zł</s><b>33 zł</b></div>
-   <p class="cena-dop">Cena promocyjna ze sklepu, stan na 27.11.2026.</p>
+   <fieldset class="warianty">
+    <legend>Wybierz wersję</legend>
+    <label class="wariant"><input type="radio" name="wersja" value="miksturka" checked><span class="w-tresc"><b>Miksturka</b><small>wersja papierowa, wysyłka na terenie Polski</small></span><span class="w-cena">33 zł</span></label>
+    <label class="wariant"><input type="radio" name="wersja" value="zestaw"><span class="w-tresc"><b>Miksturka + ebook „Jak samodzielnie uczyć się matematyki?”</b><small>Miksturka wysłana pocztą, a ebook w PDF przychodzi mailem z linkiem do pobrania od razu po opłaceniu zamówienia</small></span><span class="w-cena w-pozn">cena wkrótce</span><em class="w-znak">Wersja rozszerzona</em></label>
+   </fieldset>
+   <div class="cena podst-tylko"><s>50 zł</s><b>33 zł</b></div>
+   <p class="cena-dop podst-tylko">Cena promocyjna ze sklepu, stan na 27.11.2026.</p>
+   <div class="cena zest-tylko"><span class="cena-zest">Miksturka <em>+ ebook</em></span></div>
+   <p class="cena-dop zest-tylko">Cena zestawu pojawi się razem z premierą ebooka.</p>
    <div class="koszyk">
     <div class="ilosc"><button type="button" data-i="-1" aria-label="Mniej">-</button><input id="ile" type="text" inputmode="numeric" value="1" aria-label="Ilość"><button type="button" data-i="1" aria-label="Więcej">+</button></div>
     <button class="btn" id="dodaj" type="button">Dodaj do koszyka</button>
@@ -344,6 +388,7 @@ footer{background:var(--sz);border-top:1px solid var(--lin);padding:48px 0 30px;
    <p class="dodano" id="dodano" aria-live="polite"></p>
    <ul class="lista">
     <li><b>Format</b>4 strony A4, harmonijka 99 x 210 mm</li>
+    <li class="zest-tylko"><b>Ebook</b>PDF „Jak samodzielnie uczyć się matematyki?”, link do pobrania w mailu zaraz po opłaceniu</li>
     <li><b>Zakres</b>matematyka szkoły podstawowej, egzamin ósmoklasisty</li>
     <li><b>Płatność</b>online przez bramkę płatności</li>
     <li><b>Dostawa</b>na terenie Polski</li>

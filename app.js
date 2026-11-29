@@ -25,6 +25,10 @@
 (function(){
   var ile=document.getElementById('ile'),info=document.getElementById('dodano');
   document.querySelectorAll('.ilosc button').forEach(function(b){b.addEventListener('click',function(){var n=Math.max(1,(parseInt(ile.value,10)||1)+parseInt(b.dataset.i,10));ile.value=n})});
-  document.getElementById('dodaj').addEventListener('click',function(){var n=parseInt(ile.value,10)||1;info.textContent='Dodano do koszyka: '+n+' szt. (w podglądzie koszyk jest pokazowy)'});
+  // wybór wersji: sama Miksturka albo Miksturka + ebook
+  var box=document.getElementById('sklep-box');
+  function wersja(){var z=box.querySelector('input[name=wersja]:checked');return z?z.value:'miksturka'}
+  box.querySelectorAll('input[name=wersja]').forEach(function(r){r.addEventListener('change',function(){box.classList.toggle('zestaw',wersja()==='zestaw');info.textContent=''})});
+  document.getElementById('dodaj').addEventListener('click',function(){var n=parseInt(ile.value,10)||1;var nazwa=wersja()==='zestaw'?'Miksturka + ebook':'Miksturka';info.textContent='Dodano do koszyka: '+nazwa+', '+n+' szt. (w podglądzie koszyk jest pokazowy)'});
   document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-info').textContent='To podgląd: formularz zacznie wysyłać wiadomości na docelowej stronie.'});
 })();
